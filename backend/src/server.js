@@ -27,7 +27,7 @@ if (fs.existsSync(publicPath)) {
 }
 
 const isLocal = (origin) => /^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(origin || "");
-const allowed = new Set([...env.FRONTEND_URLS, "http://localhost:5173", "http://127.0.0.1:5173", "http://localhost:5174", "http://127.0.0.1:5174"]);
+const allowed = new Set([...env.FRONTEND_URLS, "https://theethnicweddings.com", "https://www.theethnicweddings.com", "http://localhost:5173", "http://127.0.0.1:5173", "http://localhost:5174", "http://127.0.0.1:5174"]);
 app.use(cors({
   origin: (origin, cb) => cb(null, !origin || allowed.has(origin) || isLocal(origin)),
   methods: ["GET", "POST", "PUT", "DELETE"],
