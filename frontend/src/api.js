@@ -2,7 +2,7 @@ import { DEFAULTS } from "./data/defaults";
 
 const rawApi = (import.meta.env.VITE_API_URL || "").replace(/\/$/, "");
 const isLocalHost = (u) => /^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/i.test(u || "");
-export const API = typeof window !== "undefined" && !isLocalHost(window.location.origin) && isLocalHost(rawApi) ? "" : rawApi;
+export const API = typeof window !== "undefined" && !isLocalHost(window.location.origin) && (!rawApi || isLocalHost(rawApi)) ? window.location.origin : rawApi;
 export const WA = import.meta.env.VITE_WA_NUMBER || "917092632133";
 
 export const token = {
