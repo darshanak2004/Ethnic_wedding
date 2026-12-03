@@ -21,7 +21,7 @@ export default function ContactPage() {
           <div><h2>Get in touch</h2><p style={{ marginTop: 8 }}>We would love to hear about your celebration.</p></div>
           <div><small>WhatsApp</small>{WA ? <a href={`https://wa.me/${WA}`} target="_blank" rel="noopener noreferrer">+{WA}</a> : <span className="v">Add number in .env</span>}</div>
           <div><small>Studio</small><span className="v">Thoothukudi, Tamil Nadu</span></div>
-          <div><small>Instagram</small><a href="https://www.instagram.com/ethnicweddings" target="_blank" rel="noopener noreferrer">@ethnicweddings</a></div>
+          <div><small>Instagram</small><a href="https://www.instagram.com/ethnic_weddings_" target="_blank" rel="noopener noreferrer">@ethnic_weddings_</a></div>
           <div><small>Reply time</small><span className="v">Within 24 to 48 hours</span></div>
         </aside>
         <div className="cform rv"><ContactForm /></div>

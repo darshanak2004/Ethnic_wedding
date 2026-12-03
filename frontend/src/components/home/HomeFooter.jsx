@@ -95,11 +95,11 @@ export default function HomeFooter() {
               )}
               <li>
                 <a
-                  href="https://www.instagram.com/ethnicweddings"
+                  href="https://www.instagram.com/ethnic_weddings_"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  📷 @ethnicweddings
+                  📷 @ethnic_weddings_
                 </a>
               </li>
               <li>Available across all TN districts</li>

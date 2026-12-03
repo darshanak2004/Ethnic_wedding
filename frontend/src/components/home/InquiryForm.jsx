@@ -47,8 +47,8 @@ export default function InquiryForm() {
               <small style={{ color: "var(--gold)", letterSpacing: "0.22em", textTransform: "uppercase", fontSize: "0.7rem", display: "block", marginBottom: 4 }}>
                 INSTAGRAM
               </small>
-              <a href="https://www.instagram.com/ethnicweddings" target="_blank" rel="noopener noreferrer" style={{ color: "var(--cream)", textDecoration: "none", fontSize: "1.05rem" }}>
-                @ethnicweddings
+              <a href="https://www.instagram.com/ethnic_weddings_" target="_blank" rel="noopener noreferrer" style={{ color: "var(--cream)", textDecoration: "none", fontSize: "1.05rem" }}>
+                @ethnic_weddings_
               </a>
             </div>
             <div>
