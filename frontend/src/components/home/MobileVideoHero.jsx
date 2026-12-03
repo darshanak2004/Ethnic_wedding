@@ -97,7 +97,7 @@ export default function MobileVideoHero({ onBookClick }) {
           muted
           loop
           playsInline
-          preload="auto"
+          preload="metadata"
           poster="/hero-poster.jpg?v=3"
           aria-hidden="true"
         >

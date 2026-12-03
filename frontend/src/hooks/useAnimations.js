@@ -13,12 +13,12 @@ export default function useAnimations() {
       const door = document.getElementById("door");
       let d = 0.1;
       if (door) {
-        d = 0.75;
+        d = 2.0;
         gsap.timeline({ onComplete: () => door.remove() })
-          .from("#door .em", { opacity: 0, scale: 0.9, duration: 0.3, ease: "power2.out" })
-          .to("#door .em", { opacity: 0, duration: 0.15, ease: "power2.in" }, 0.6)
-          .to("#door .l", { xPercent: -100, duration: 0.35, ease: "power3.inOut" }, 0.65)
-          .to("#door .r", { xPercent: 100, duration: 0.35, ease: "power3.inOut" }, 0.65);
+          .from("#door .em", { opacity: 0, scale: 0.9, duration: 0.55, ease: "power2.out" })
+          .to("#door .em", { opacity: 0, duration: 0.3, ease: "power2.in" }, 1.65)
+          .to("#door .l", { xPercent: -100, duration: 0.85, ease: "power3.inOut" }, 1.8)
+          .to("#door .r", { xPercent: 100, duration: 0.85, ease: "power3.inOut" }, 1.8);
       }
       if ($$(".hero").length) {
         gsap.timeline({ delay: d, defaults: { ease: "power3.out" } })

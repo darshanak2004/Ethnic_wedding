@@ -18,12 +18,22 @@ app.set("trust proxy", 1); // Render/Railway/Fly/GoDaddy sit behind a proxy
 app.disable("x-powered-by");
 app.use(helmet({ contentSecurityPolicy: false, crossOriginResourcePolicy: { policy: "cross-origin" } }));
 
-// Serve frontend build & static media assets
+// Serve frontend build & static media assets with caching
+const staticOpts = {
+  maxAge: "7d",
+  setHeaders: (res, filePath) => {
+    if (filePath.endsWith(".html")) {
+      res.setHeader("Cache-Control", "no-cache");
+    } else if (/[\\/]assets[\\/].*-[a-zA-Z0-9_-]{8,}\.(js|css)$/.test(filePath)) {
+      res.setHeader("Cache-Control", "public, max-age=31536000, immutable");
+    }
+  },
+};
 if (fs.existsSync(distPath)) {
-  app.use(express.static(distPath));
+  app.use(express.static(distPath, staticOpts));
 }
 if (fs.existsSync(publicPath)) {
-  app.use(express.static(publicPath));
+  app.use(express.static(publicPath, { maxAge: "7d" }));
 }
 
 const isLocal = (origin) => /^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(origin || "");
